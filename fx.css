@@ -204,3 +204,6 @@
   .art-pulse, .art-run { animation: none; }
   .contact.sheet { clip-path: none; }
 }
+.sheet .btn--solid { background: var(--c1); color: #fff; }
+.sheet .btn--solid:hover { background: #7aa2ff; }
+.impact__label { text-align: center; }
