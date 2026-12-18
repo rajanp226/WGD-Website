@@ -22,9 +22,14 @@
         t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
       d.setAttribute('data-theme', t);
+      var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = null;
+      try { seen = sessionStorage.getItem('wgd-seen'); } catch (e) {}
+      if (!rm && !seen) d.classList.add('has-loader');
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="fx.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,6 +55,15 @@
   </script>
 </head>
 <body>
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mark"><span>W</span><span>G</span><span>D</span></div>
+      <p class="loader__tag">Systems Engineering &amp; Integration</p>
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+  <div class="cursor" aria-hidden="true"></div>
+
   <span id="top" class="top-anchor" aria-hidden="true"></span>
   <a class="skip" href="#main">Skip to content</a>
   <div class="progress" aria-hidden="true"><span></span></div>
@@ -135,33 +149,78 @@
         <p class="eyebrow">What we do</p>
         <h2 id="services-title" class="section-title">Three practices, one systems view</h2>
       </div>
-      <div class="svc-grid">
-        <article class="svc reveal">
-          <span class="svc__num">01</span>
-          <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="7" width="32" height="34" rx="3"/><path d="M15 16h18M15 23h18M15 30h11"/></svg>
-          <h3>Advisory</h3>
-          <p class="svc__lead">Operation systems, project management and program management.</p>
-          <p>Our subject-matter experts and project managers give objective, practical, results-driven advice, shaped around each client's needs.</p>
+      <div class="stack">
+        <article class="panel" style="--i:0">
+          <div class="panel__inner">
+            <div class="panel__copy">
+              <p class="panel__kicker"><span class="panel__num">01</span> Practice</p>
+              <h3 class="panel__title">Advisory</h3>
+              <p class="panel__lead">Operation systems, project management and program management.</p>
+              <p class="panel__body">Our subject-matter experts and project managers give objective, practical, results-driven advice, shaped around each client's needs.</p>
+            </div>
+            <svg class="panel__art art-advisory" viewBox="0 0 400 300" aria-hidden="true">
+              <g class="art-grid"><path d="M60 40V270M140 40V270M220 40V270M300 40V270M380 40V270" pathLength="1"/></g>
+              <rect class="art-bar" x="60" y="62" width="150" height="22" rx="5"/>
+              <rect class="art-bar" x="120" y="100" width="170" height="22" rx="5" style="--d:.15s"/>
+              <rect class="art-bar art-bar--b" x="190" y="138" width="130" height="22" rx="5" style="--d:.3s"/>
+              <rect class="art-bar" x="240" y="176" width="120" height="22" rx="5" style="--d:.45s"/>
+              <rect class="art-bar art-bar--b" x="300" y="214" width="80" height="22" rx="5" style="--d:.6s"/>
+              <path class="art-line" d="M210 73H230V111M290 111H300V149M320 149H330V187M360 187H368V225" pathLength="1"/>
+              <circle class="art-node" cx="380" cy="252" r="8"/>
+            </svg>
+          </div>
         </article>
-        <article class="svc reveal">
-          <span class="svc__num">02</span>
-          <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="10" r="4"/><path d="M22 13.5 12 40M26 13.5 36 40M15.5 31h17"/></svg>
-          <h3>Engineering</h3>
-          <p class="svc__lead">System design, network design, system architecture and enterprise architecture.</p>
-          <p>Decades of experience with critical infrastructure, mass transportation and communication systems, including hands-on design and implementation of large-scale systems.</p>
+        <article class="panel" style="--i:1">
+          <div class="panel__inner">
+            <div class="panel__copy">
+              <p class="panel__kicker"><span class="panel__num">02</span> Practice</p>
+              <h3 class="panel__title">Engineering</h3>
+              <p class="panel__lead">System design, network design, system architecture and enterprise architecture.</p>
+              <p class="panel__body">Decades of experience with critical infrastructure, mass transportation and communication systems, including hands-on design and implementation of large-scale systems.</p>
+            </div>
+            <svg class="panel__art art-eng" viewBox="0 0 400 300" aria-hidden="true">
+              <path class="art-line" d="M200 150L90 70M200 150L320 64M200 150L80 230M200 150L330 236M200 150L200 40M90 70L200 40L320 64M80 230L200 268L330 236M90 70L80 230M320 64L330 236" pathLength="1"/>
+              <circle class="art-node art-node--hub" cx="200" cy="150" r="22"/>
+              <circle class="art-node" cx="90" cy="70" r="10" style="--d:.2s"/>
+              <circle class="art-node" cx="320" cy="64" r="10" style="--d:.3s"/>
+              <circle class="art-node" cx="80" cy="230" r="10" style="--d:.4s"/>
+              <circle class="art-node" cx="330" cy="236" r="10" style="--d:.5s"/>
+              <circle class="art-node" cx="200" cy="40" r="8" style="--d:.6s"/>
+              <circle class="art-node" cx="200" cy="268" r="8" style="--d:.7s"/>
+              <circle class="art-pulse" cx="200" cy="150" r="22"/>
+            </svg>
+          </div>
         </article>
-        <article class="svc reveal">
-          <span class="svc__num">03</span>
-          <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="18" r="7"/><circle cx="32" cy="30" r="7"/><path d="M16 4v4M16 28v4M4 18h4M24 18h4M32 16v4M32 40v4M20 30h4M40 30h4"/></svg>
-          <h3>Integration</h3>
-          <p class="svc__lead">Solution design and system scalability.</p>
-          <p>We integrate complex systems and oversee enterprise architecture: physical and logical network design, cybersecurity design and strategy, SCADA integration, CCTV, DAS and wireless systems.</p>
+        <article class="panel" style="--i:2">
+          <div class="panel__inner">
+            <div class="panel__copy">
+              <p class="panel__kicker"><span class="panel__num">03</span> Practice</p>
+              <h3 class="panel__title">Integration</h3>
+              <p class="panel__lead">Solution design and system scalability.</p>
+              <p class="panel__body">We integrate complex systems and oversee enterprise architecture: physical and logical network design, cybersecurity design and strategy, SCADA integration, CCTV, DAS and wireless systems.</p>
+            </div>
+            <svg class="panel__art art-int" viewBox="0 0 400 300" aria-hidden="true">
+              <path class="art-line" d="M40 150H360" pathLength="1"/>
+              <path class="art-line" d="M80 150V96M160 150V96M240 150V96M320 150V96M120 150V204M200 150V204M280 150V204" pathLength="1" style="--d:.25s"/>
+              <g class="art-mods">
+                <rect x="52" y="50" width="56" height="46" rx="8"/><rect x="132" y="50" width="56" height="46" rx="8"/>
+                <rect x="212" y="50" width="56" height="46" rx="8"/><rect x="292" y="50" width="56" height="46" rx="8"/>
+                <rect x="92" y="204" width="56" height="46" rx="8"/><rect x="172" y="204" width="56" height="46" rx="8"/>
+                <rect x="252" y="204" width="56" height="46" rx="8"/>
+              </g>
+              <g class="art-labels">
+                <text x="80" y="78">SCADA</text><text x="160" y="78">CCTV</text><text x="240" y="78">DAS</text><text x="320" y="78">RADIO</text>
+                <text x="120" y="232">LAN</text><text x="200" y="232">WAN</text><text x="280" y="232">CYBER</text>
+              </g>
+              <circle class="art-run" r="5" cx="0" cy="0"/>
+            </svg>
+          </div>
         </article>
       </div>
     </section>
 
     <!-- NUMBERS: pinned figures that zoom in, hold, then move past -->
-    <section class="impact" id="numbers" aria-labelledby="impact-title" data-pin>
+    <section class="impact sheet" id="numbers" aria-labelledby="impact-title" data-pin>
       <div class="impact__sticky">
         <h2 id="impact-title" class="impact__label eyebrow">WGD, by the numbers</h2>
         <ol class="impact__list">
@@ -267,7 +326,7 @@
     </section>
 
     <!-- CASE STUDY: the five areas of risk fill in as you scroll -->
-    <section class="case" id="case" aria-labelledby="case-title" data-pin>
+    <section class="case sheet" id="case" aria-labelledby="case-title" data-pin>
       <div class="case__sticky">
         <div class="case__text">
           <p class="eyebrow">Recent project · Light Rail Transit</p>
@@ -477,7 +536,7 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
+    <section class="contact sheet" id="contact" aria-labelledby="contact-title">
       <div class="contact__inner">
         <p class="eyebrow">Contact us</p>
         <h2 id="contact-title" class="contact__title">
@@ -516,6 +575,7 @@
   </main>
 
   <footer class="footer">
+    <p class="foot-mark" aria-hidden="true"><span>WGD</span></p>
     <div class="footer__brand">
       <a class="nav__logo" href="#top" aria-label="WGD Consulting Inc., back to top">
         <span class="logo-mark" aria-hidden="true">WGD</span>
@@ -529,10 +589,11 @@
     </div>
   </footer>
 
-  <script src="hero.js?v=2" defer></script>
-  <script src="main.js?v=2" defer></script>
-  <script src="explode.js?v=2" defer></script>
-  <script src="land.js?v=2" defer></script>
-  <script src="globe.js?v=2" defer></script>
+  <script src="hero.js?v=3" defer></script>
+  <script src="main.js?v=3" defer></script>
+  <script src="fx.js?v=3" defer></script>
+  <script src="explode.js?v=3" defer></script>
+  <script src="land.js?v=3" defer></script>
+  <script src="globe.js?v=3" defer></script>
 </body>
 </html>

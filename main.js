@@ -19,14 +19,21 @@
   $$('[data-year]').forEach(function (e) { e.textContent = new Date().getFullYear(); });
 
   var hero = $('.hero');
-  requestAnimationFrame(function () {
+  function startHero() {
     requestAnimationFrame(function () {
       if (!hero) return;
       hero.classList.add('is-ready');
       // once the entrance has played, the scroll loop drives the words directly
-      setTimeout(function () { hero.classList.add('is-live'); dirty = true; kick(); }, 1500);
+      setTimeout(function () { hero.classList.add('is-live'); dirty = true; kick(); }, 1700);
     });
-  });
+  }
+  // when the opening screen is up, the headline waits for it to lift
+  if (document.documentElement.classList.contains('has-loader')) {
+    var started = false;
+    var go = function () { if (!started) { started = true; startHero(); } };
+    document.addEventListener('wgd:reveal', go);
+    setTimeout(go, 4000);
+  } else requestAnimationFrame(startHero);
 
   /* ------------------------------------------------------------------ */
   /* Menu (phones and tablets)                                            */
