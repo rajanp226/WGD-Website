@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>WGD Consulting Inc. · Systems Engineering &amp; Integration</title>
+  <meta name="description" content="WGD Consulting Inc. is a Toronto systems engineering and integration firm specializing in controls-based integration of Industrial Control Systems (ICS) and Operational Technologies (OT) for mass transit, rail, airports and smart cities.">
+  <meta name="theme-color" content="#0b1d45">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WGD Consulting Inc.">
+  <meta property="og:title" content="WGD Consulting Inc. · Systems Engineering &amp; Integration">
+  <meta property="og:description" content="Advisory, engineering and integration for Industrial Control Systems and Operational Technologies. Toronto, Canada.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      var t = null;
+      try { t = localStorage.getItem('wgd-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "WGD Consulting Inc.",
+    "description": "A systems engineering firm specializing in controls-based integration of Industrial Control Systems (ICS) and Operational Technologies (OT).",
+    "email": "info@wgdconsulting.com",
+    "telephone": "+1-647-952-2879",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "620 Wilson Ave, Suite 504",
+      "addressLocality": "Toronto",
+      "addressRegion": "ON",
+      "postalCode": "M3K 1Z3",
+      "addressCountry": "CA"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/wgd-consulting-inc",
+      "https://twitter.com/WGD_Consulting",
+      "https://github.com/WGD-Consulting-Inc/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <span id="top" class="top-anchor" aria-hidden="true"></span>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav">
+    <a class="nav__logo" href="#top" aria-label="WGD Consulting Inc., back to top">
+      <span class="logo-mark" aria-hidden="true">WGD</span>
+      <span class="logo-word">Consulting</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#systems">Systems</a></li>
+        <li><a href="#markets">Markets</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#careers">Careers</a></li>
+      </ul>
+    </nav>
+    <div class="nav__end">
+      <a class="nav__cta" href="#contact">Contact</a>
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#systems">Systems</a></li>
+        <li><a href="#markets">Markets</a></li>
+        <li><a href="#case">Case study</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- HERO: a live network schematic; the title opens up as you scroll -->
+    <section class="hero" aria-labelledby="hero-title" data-pin>
+      <div class="hero__sticky">
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow">WGD Consulting Inc. · Toronto</p>
+          <h1 id="hero-title" class="hero__title">
+            <span class="hw">Systems</span>
+            <span class="hw">Engineering</span>
+            <span class="hw hw--amp">&amp;</span>
+            <span class="hw hw--grad">Integration</span>
+          </h1>
+          <div class="hero__meta">
+            <p class="hero__lede">We work with agencies, contractors, owners and operators to design, develop and implement complex solutions.</p>
+            <div class="hero__actions">
+              <a class="btn btn--solid" href="#contact">Tell us about your project</a>
+              <a class="btn btn--line" href="#services">Our services</a>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#intro">
+          <span class="scroll-cue__pill" aria-hidden="true"><span></span></span>
+          <span class="scroll-cue__text">Scroll</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- INTRO: words light up as you scroll -->
+    <section class="intro" id="intro" aria-label="Who we are">
+      <p class="eyebrow">Who we are</p>
+      <p class="intro__text" data-words>We are a systems integration and engineering firm specializing in Systems Engineering, Communication Engineering, Physical Security Engineering, Electrical Design, EMI/EMC, Cybersecurity and controls-based integration for Industrial Control Systems (ICS) and Operational Technologies (OT).</p>
+    </section>
+
+    <!-- SERVICES: three practices -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2 id="services-title" class="section-title">Three practices, one systems view</h2>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <span class="svc__num">01</span>
+          <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="7" width="32" height="34" rx="3"/><path d="M15 16h18M15 23h18M15 30h11"/></svg>
+          <h3>Advisory</h3>
+          <p class="svc__lead">Operation systems, project management and program management.</p>
+          <p>Our subject-matter experts and project managers give objective, practical, results-driven advice, shaped around each client's needs.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="svc__num">02</span>
+          <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="10" r="4"/><path d="M22 13.5 12 40M26 13.5 36 40M15.5 31h17"/></svg>
+          <h3>Engineering</h3>
+          <p class="svc__lead">System design, network design, system architecture and enterprise architecture.</p>
+          <p>Decades of experience with critical infrastructure, mass transportation and communication systems, including hands-on design and implementation of large-scale systems.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="svc__num">03</span>
+          <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="18" r="7"/><circle cx="32" cy="30" r="7"/><path d="M16 4v4M16 28v4M4 18h4M24 18h4M32 16v4M32 40v4M20 30h4M40 30h4"/></svg>
+          <h3>Integration</h3>
+          <p class="svc__lead">Solution design and system scalability.</p>
+          <p>We integrate complex systems and oversee enterprise architecture: physical and logical network design, cybersecurity design and strategy, SCADA integration, CCTV, DAS and wireless systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- NUMBERS: pinned figures that zoom in, hold, then move past -->
+    <section class="impact" id="numbers" aria-labelledby="impact-title" data-pin>
+      <div class="impact__sticky">
+        <h2 id="impact-title" class="impact__label eyebrow">WGD, by the numbers</h2>
+        <ol class="impact__list">
+          <li class="stat"><span class="stat__num">7</span><span class="stat__txt">engineering disciplines under one roof, from communications to EMI/EMC</span></li>
+          <li class="stat"><span class="stat__num">3</span><span class="stat__txt">practices that work as one: advisory, engineering and integration</span></li>
+          <li class="stat"><span class="stat__num">4</span><span class="stat__txt">markets served: mass transit, rail, airports and smart cities</span></li>
+          <li class="stat"><span class="stat__num">5</span><span class="stat__txt">areas of risk in our transit cybersecurity assessment work</span></li>
+          <li class="stat"><span class="stat__num">$10M+</span><span class="stat__txt">saved on projects, in the tens of millions of dollars, by finding issues early</span></li>
+          <li class="stat"><span class="stat__num">13</span><span class="stat__txt">industry events, conferences and job fairs since 2021</span></li>
+        </ol>
+        <div class="impact__dots" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- OT / ICS definitions -->
+    <section class="defs" aria-labelledby="defs-title">
+      <div class="section-head">
+        <p class="eyebrow">Securing industrial networks</p>
+        <h2 id="defs-title" class="section-title">The systems that run the city</h2>
+      </div>
+      <div class="defs-grid">
+        <article class="def reveal">
+          <p class="def__abbr" aria-hidden="true">OT</p>
+          <h3>Operational Technology</h3>
+          <p>Hardware and software to monitor and control physical processes, devices and infrastructure.</p>
+        </article>
+        <article class="def reveal">
+          <p class="def__abbr" aria-hidden="true">ICS</p>
+          <h3>Industrial Control Systems</h3>
+          <p>The devices, systems, controls and networks that manage a variety of industrial processes.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPLODED VIEW: the integrated system, taken apart -->
+    <section class="explode" id="systems" aria-labelledby="explode-title" data-pin>
+      <div class="explode__sticky">
+        <div class="explode__head">
+          <p class="eyebrow">Exploded view</p>
+          <h2 id="explode-title" class="section-title">One system, seven layers</h2>
+          <p class="explode__sub">How the parts of a transit or city system fit together, from field devices to enterprise architecture. We design, configure, test, program and integrate every layer.</p>
+        </div>
+        <canvas class="explode__canvas" role="img" aria-label="Exploded view of an integrated industrial control system in seven layers, from field devices at the bottom to enterprise architecture at the top."></canvas>
+        <ol class="explode__legend">
+          <li><b>Enterprise architecture</b> how every system fits the organization</li>
+          <li><b>Cybersecurity</b> design and strategy</li>
+          <li><b>SCADA and controls</b> industrial control systems</li>
+          <li><b>Networks</b> physical and logical design</li>
+          <li><b>Communications</b> radio, DAS and wireless</li>
+          <li><b>Physical security</b> CCTV and access</li>
+          <li><b>Field and infrastructure</b> operational technology</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- MARKETS: vertical scroll drives a horizontal track -->
+    <section class="work" id="markets" aria-labelledby="markets-title" data-pin>
+      <div class="work__sticky">
+        <div class="section-head work__head">
+          <p class="eyebrow">Markets we serve</p>
+          <h2 id="markets-title" class="section-title">Complex systems, critical places</h2>
+        </div>
+        <div class="work__viewport">
+          <ul class="work__track">
+            <li class="card">
+              <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="30" rx="6"/><path d="M10 24h28M17 36l-5 7M31 36l5 7"/><circle cx="17" cy="30" r="1.8"/><circle cx="31" cy="30" r="1.8"/></svg>
+              <p class="card__kicker">Market</p>
+              <h3 class="card__title">Mass Transit</h3>
+              <p class="card__body">Our expertise in cybersecurity, SCADA, CCTV, radio and networks helps transit projects meet current standards. We integrate systems between design and implementation, and bring designers, constructors, vendors and maintainers together.</p>
+              <p class="card__tags"><span>Cybersecurity</span><span>SCADA</span><span>Radio</span></p>
+            </li>
+            <li class="card">
+              <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42 18 6M40 42 30 6M12 32h24M14.5 23h19M16.5 14h15"/></svg>
+              <p class="card__kicker">Market</p>
+              <h3 class="card__title">Rail and Light Rail Transit</h3>
+              <p class="card__body">Systems integration and cybersecurity for rail and LRT projects, with the same focus on standards, integration and keeping every team on the project working together.</p>
+              <p class="card__tags"><span>LRT</span><span>Integration</span><span>Standards</span></p>
+            </li>
+            <li class="card">
+              <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4c2 0 3 2 3 4v12l15 9v4l-15-4v9l5 4v3l-8-2-8 2v-3l5-4v-9L6 33v-4l15-9V8c0-2 1-4 3-4z"/></svg>
+              <p class="card__kicker">Market</p>
+              <h3 class="card__title">Airports</h3>
+              <p class="card__body">Experience building secure CCTV systems at busy, high-profile airports, using new technology and proven methods to deliver critical projects on time and on budget.</p>
+              <p class="card__tags"><span>CCTV</span><span>Security</span><span>Delivery</span></p>
+            </li>
+            <li class="card">
+              <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 42h38M9 42V20h9v22M18 42V8h12v34M30 42V16h9v26"/><path d="M22 14h4M22 20h4M22 26h4M12 26h3M33 22h3M33 28h3"/></svg>
+              <p class="card__kicker">Market</p>
+              <h3 class="card__title">Smart Cities</h3>
+              <p class="card__body">Cities are looking for new and innovative ways to serve their citizens. We manage the integration of complex city technologies to reduce risk and give clients assurance that new technology will perform as promised.</p>
+              <p class="card__tags"><span>Integration</span><span>Risk</span><span>Assurance</span></p>
+            </li>
+            <li class="card card--feature">
+              <p class="card__kicker">Our approach</p>
+              <h3 class="card__title">Find issues early</h3>
+              <p class="card__body">A systems engineering approach catches problems before they reach the field, which reduces risk and rework. It has saved projects tens of millions of dollars.</p>
+              <a class="card__link" href="#case">See a case study<span aria-hidden="true"> →</span></a>
+            </li>
+          </ul>
+        </div>
+        <div class="work__bar" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- CASE STUDY: the five areas of risk fill in as you scroll -->
+    <section class="case" id="case" aria-labelledby="case-title" data-pin>
+      <div class="case__sticky">
+        <div class="case__text">
+          <p class="eyebrow">Recent project · Light Rail Transit</p>
+          <h2 id="case-title" class="case__title">Cybersecurity Risk Assessment</h2>
+          <p class="case__quote">A first step in assessing risk on transit cyber systems is finding the operator's appetite for risk.</p>
+          <ol class="case__steps">
+            <li class="cs"><b>The client</b> An Ontario-based transit agency and its cyber systems.</li>
+            <li class="cs"><b>The method</b> Industry guidelines for the sector from the American Public Transportation Association (APTA) and the National Institute of Standards and Technology (NIST).</li>
+            <li class="cs"><b>The focus</b> Five key areas of risk: safety, operations, financial loss, brand and legal.</li>
+            <li class="cs"><b>The result</b> A final report with the findings and recommendations, including priority timelines for remediation.</li>
+          </ol>
+        </div>
+        <div class="case__ring">
+          <svg class="ring" viewBox="-160 -160 320 320" role="img" aria-label="The five areas of risk: safety, operations, financial loss, brand and legal.">
+            <circle class="ring__track" r="118"/>
+            <g class="ring__segs"></g>
+            <circle class="ring__core" r="70"/>
+            <text class="ring__big" y="4" text-anchor="middle">5</text>
+            <text class="ring__small" y="30" text-anchor="middle">areas of risk</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS: timeline draws as you go -->
+    <section class="events" id="events" aria-labelledby="events-title">
+      <div class="section-head">
+        <p class="eyebrow">News and events</p>
+        <h2 id="events-title" class="section-title">Where you'll find us</h2>
+        <p class="section-sub">We exhibit, present and recruit across the transit and rail industry.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline__line" aria-hidden="true"><span></span></div>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">September 22 to 25, 2026 · Berlin, Germany</p>
+          <h3 class="ev__title">InnoTrans 2026</h3>
+          <p>WGD at InnoTrans, the international trade fair for transport technology.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">June 17 and 18, 2026 · Mississauga, Ontario</p>
+          <h3 class="ev__title">TRACCS Rail Day 2026 · Booth 508</h3>
+          <p>Canada's first outdoor transit and rail exhibition, held in a real railway environment, with demonstrations, expert forums and networking.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">2025</p>
+          <h3 class="ev__title">TRACCS Annual Charitable Golf Tournament</h3>
+          <p>A day for people across the transit and rail industry to connect and build relationships.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">2024</p>
+          <h3 class="ev__title">TRACCS Rail Day 2024 · Booth 411</h3>
+          <p>Our booth at Canada's outdoor rail exhibition.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">October 9 to 11, 2023 · Orlando, Florida</p>
+          <h3 class="ev__title">APTA TRANSform Conference and Expo · Booth 1252</h3>
+          <p>The expo for public transportation technology and services.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">2023</p>
+          <h3 class="ev__title">TRACCS Rail Day 2023 · Booth 504</h3>
+          <p>Back at Canada's outdoor rail exhibition.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">February 2, 2023 · Oshawa, Ontario</p>
+          <h3 class="ev__title">Ontario Tech University Job Fair</h3>
+          <p>Campus recruitment for full-time, part-time and co-op roles.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">October 9 to 12, 2022 · Seattle, Washington</p>
+          <h3 class="ev__title">APTA TRANSform Conference 2022</h3>
+          <p>We took part in APTA's annual conference.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">September 20 to 23, 2022 · Berlin, Germany</p>
+          <h3 class="ev__title">InnoTrans 2022</h3>
+          <p>WGD at the transport technology trade fair in Berlin.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">2022</p>
+          <h3 class="ev__title">TRACCS Rail Day 2022 · Booth 504</h3>
+          <p>Our booth at Canada's outdoor rail exhibition.</p>
+        </article>
+        <article class="ev reveal">
+          <div class="ev__dot" aria-hidden="true"></div>
+          <p class="ev__when">2021 and 2022</p>
+          <h3 class="ev__title">Presentations, conferences and job fairs</h3>
+          <p>A TRACCS presentation on system integration and cybersecurity in transit, the 2nd Annual Smart Rail Technology Conference, and the Queen's EngSoc Sustainability and Diversity Job Fair.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GLOBE: flights from Toronto to the shows -->
+    <section class="journey" id="world" aria-labelledby="journey-title" data-pin>
+      <div class="journey__sticky">
+        <div class="journey__head">
+          <p class="eyebrow">From Toronto</p>
+          <h2 id="journey-title" class="section-title">To the world's transit shows</h2>
+          <p class="journey__sub">Based in Toronto, we take our work to the industry's biggest stages in Europe and the United States.</p>
+        </div>
+        <canvas class="journey__canvas" role="img" aria-label="A 3D globe. Flights leave Toronto for InnoTrans in Berlin, APTA in Seattle, APTA in Orlando, and InnoTrans in Berlin again."></canvas>
+        <div class="journey__hud" aria-hidden="true">
+          <div class="hud__cell"><span class="hud__k">From</span><span class="hud__v">YYZ <i>Toronto</i></span></div>
+          <div class="hud__track"><span class="hud__bar"></span><span class="hud__km">0 km</span></div>
+          <div class="hud__cell hud__cell--to"><span class="hud__k">To</span><span class="hud__v"><span class="hud__code">BER</span> <i class="hud__city">Berlin</i></span></div>
+          <div class="hud__status"><span class="hud__dot"></span><span class="hud__state">Boarding</span><span class="hud__date">InnoTrans 2022</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES: marquees move with the scroll; calm chips -->
+    <section class="skills" id="capabilities" aria-labelledby="cap-title">
+      <div class="marquee" aria-hidden="true" data-dir="1">
+        <div class="marquee__inner"><span>Systems Engineering · Communication Engineering · Physical Security · Electrical Design · EMI/EMC · Cybersecurity · ICS · OT ·&nbsp;</span></div>
+      </div>
+      <div class="marquee marquee--alt" aria-hidden="true" data-dir="-1">
+        <div class="marquee__inner"><span>SCADA · CCTV · DAS · Radio · Wireless · Network Design · Enterprise Architecture · Program Management ·&nbsp;</span></div>
+      </div>
+
+      <div class="section-head">
+        <p class="eyebrow">Capabilities</p>
+        <h2 id="cap-title" class="section-title">What we bring to a project</h2>
+      </div>
+
+      <div class="skill-groups">
+        <div class="skill-group reveal">
+          <h3>Engineering disciplines</h3>
+          <ul class="chips"><li>Systems Engineering</li><li>Communication Engineering</li><li>Physical Security Engineering</li><li>Electrical Design</li><li>EMI/EMC</li><li>Cybersecurity</li><li>Controls-based integration</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Systems we integrate</h3>
+          <ul class="chips"><li>SCADA</li><li>CCTV</li><li>DAS</li><li>Radio</li><li>Wireless</li><li>Physical networks</li><li>Logical networks</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Advisory and delivery</h3>
+          <ul class="chips"><li>Operation systems</li><li>Project management</li><li>Program management</li><li>Solution design</li><li>System scalability</li><li>Operational readiness</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Guidelines and industry</h3>
+          <ul class="chips"><li>APTA</li><li>NIST</li><li>TRACCS</li><li>WTS</li><li>Toronto Railway Club</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT: mission and values -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <p class="eyebrow">About WGD</p>
+        <h2 id="about-title" class="section-title">Committed to acting with integrity in all we do</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about__story reveal">
+          <p>WGD is a design, engineering, project management and integration firm focused on communications systems for large, complex public infrastructure projects.</p>
+          <p>Our staff have a track record of delivering compliant systems. We design, configure, test, program and integrate them for project agreement compliance and operational readiness.</p>
+        </div>
+        <article class="about__card about__card--mission reveal">
+          <h3>Our mission</h3>
+          <p>To integrate and secure the operational technology used in industrial control systems, so that critical infrastructure and services are not at risk.</p>
+        </article>
+        <article class="about__card reveal">
+          <h3>Our values</h3>
+          <ul class="values">
+            <li>Excellence</li><li>Innovation</li><li>Collaboration</li><li>Respect for others</li><li>Celebrating diversity</li><li>Integrity and honesty</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CAREERS -->
+    <section class="careers" id="careers" aria-labelledby="careers-title">
+      <div class="section-head">
+        <p class="eyebrow">Careers</p>
+        <h2 id="careers-title" class="section-title">Join a team that makes a difference</h2>
+        <p class="section-sub">We're always looking for talented people: consultants, subject-matter experts, project managers and coordinators, and business analysts.</p>
+      </div>
+      <div class="careers-grid">
+        <article class="path reveal">
+          <h3>Early career professionals</h3>
+          <p>A culture that rewards dedication with support and encouragement.</p>
+        </article>
+        <article class="path reveal">
+          <h3>Experienced professionals</h3>
+          <p>A range of challenging opportunities that help you advance your career.</p>
+        </article>
+        <article class="path path--roles reveal">
+          <h3>Recent openings</h3>
+          <ul class="roles">
+            <li><span>OT Network and Cybersecurity Technician</span><time datetime="2026-11-04">Nov 2026</time></li>
+            <li><span>Cybersecurity Program Lead</span><time datetime="2026-09-22">Sep 2026</time></li>
+            <li><span>Engineering Analyst I</span><time datetime="2026-09-18">Sep 2026</time></li>
+            <li><span>Coordinator, Project Management Office</span><time datetime="2026-09-18">Sep 2026</time></li>
+            <li><span>Network Support Technician</span><time datetime="2026-03-30">Mar 2026</time></li>
+          </ul>
+          <a class="btn btn--line btn--sm" href="mailto:info@wgdconsulting.com?subject=Careers%20at%20WGD">Ask about a role</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__inner">
+        <p class="eyebrow">Contact us</p>
+        <h2 id="contact-title" class="contact__title">
+          <span class="cw">Let's</span> <span class="cw">work</span> <span class="cw cw--grad">together.</span>
+        </h2>
+        <p class="contact__sub">Tell us about your project. Pick an area and we'll start the email for you.</p>
+        <div class="area" role="group" aria-label="Area of interest">
+          <button type="button" class="area__btn is-on" aria-pressed="true" data-area="Advisory">Advisory</button>
+          <button type="button" class="area__btn" aria-pressed="false" data-area="Engineering">Engineering</button>
+          <button type="button" class="area__btn" aria-pressed="false" data-area="Integration">Integration</button>
+        </div>
+        <div class="contact__actions">
+          <a class="btn btn--solid contact__mail" href="mailto:info@wgdconsulting.com?subject=Project%20enquiry%3A%20Advisory">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.3L18.4 7H5.6z"/></svg>
+            Email info@wgdconsulting.com
+          </a>
+          <a class="btn btn--line" href="tel:+16479522879">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            +1 647 952-2879
+          </a>
+        </div>
+        <div class="office reveal">
+          <div>
+            <p class="office__k">Office</p>
+            <p class="office__v">620 Wilson Ave, Suite 504<br>Toronto, ON M3K 1Z3</p>
+          </div>
+          <a class="office__map" href="https://goo.gl/maps/WV45fCvSUnoPtz8HA" rel="noopener">Get directions<span aria-hidden="true"> →</span></a>
+        </div>
+        <ul class="social">
+          <li><a href="https://www.linkedin.com/company/wgd-consulting-inc" rel="noopener" aria-label="WGD on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21H9z"/></svg></a></li>
+          <li><a href="https://twitter.com/WGD_Consulting" rel="noopener" aria-label="WGD on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a></li>
+          <li><a href="https://github.com/WGD-Consulting-Inc/" rel="noopener" aria-label="WGD on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <a class="nav__logo" href="#top" aria-label="WGD Consulting Inc., back to top">
+        <span class="logo-mark" aria-hidden="true">WGD</span>
+        <span class="logo-word">Consulting</span>
+      </a>
+      <p>A systems engineering firm specializing in controls-based integration of Industrial Control Systems (ICS) and Operational Technologies (OT).</p>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2022 to <span data-year>2026</span> WGD Consulting Inc. All rights reserved.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="hero.js?v=1" defer></script>
+  <script src="main.js?v=1" defer></script>
+  <script src="explode.js?v=1" defer></script>
+  <script src="land.js?v=1" defer></script>
+  <script src="globe.js?v=1" defer></script>
+</body>
+</html>
